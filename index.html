@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELYPSE SEGURANÇA DIGITAL</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&display=swap" rel="stylesheet"> 
+    <link href="style.css" rel="stylesheet"> 
+</head>
+<body>
+    <!-- animação da grade Background -->   
+    <div class="gradiente-sobrepor"></div> 
+ 
+    <!-- formas animadas -->
+    <div class="forma-conteiner">
+        <div class="forma forma-circulo"></div>
+        <div class="forma forma-triangulo"></div> 
+        <div class="forma forma-quadrado"></div>
+    </div>
+
+    <div id="particles"></div>
+    
+    <!-- Navegação -->
+    <nav id="navbar">
+        <div class="nav-conteiner">
+            <a href="#home" class="logo-link">
+                <img src="./images/logo.png" alt="logo.png" width="30rem" height="25rem" >
+                <span class="logo-texto">ELYPSE SEGURANÇA DIGITAL</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#caracteristica" class="nav-link">Características</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+   <!-- Seção Home -->
+    <section class="home" id="home">
+        <div class="home-conteudo">
+            <div class="texto-rotacao">
+                <div class="texto-conjunto active">
+                    <h1 class="glitch-texto" data-text="O FUTURO É AGORA">O FUTURO É AGORA</h1>
+                    <p class="subtitulo">Entre na próxima dimensão da invovação e segurança digital</p>
+                </div>
+                <div class="texto-conjunto">
+                    <h1 class="glitch-texto" data-text="Elypse Segurança Digital">Elypse Segurança Digital</h1>
+                    <p class="subtitulo">Onde a tecnologia encontra possibilidades infinitas.</p>
+                </div>
+                <div class="texto-conjunto">
+                    <h1 class="glitch-texto" data-text="Sua Empresa Protegida">Sua Empresa Protegida</h1>
+                    <p class="subtitulo">Potencializando a revolução digital de amanhã hoje</p>
+                </div>
+            </div>
+        </div>
+        <div class="cta-conteiner">
+            <a href="#caracteristica" class="cta-button cta-primary">Vamos Começar</a>
+            <a href="#sobre" class="cta-button cta-secondary">Saiba Mais</a>
+        </div>
+    </section>
+
+     <!-- Seção Características com abas -->
+    <section class="caracteristica" id="caracteristica">
+        <h2 class="secao-titulo">Características Principais</h2>
+        <div class="caracteristica-conteiner">
+            <div class="caracteristica-abas">
+                <div class="aba-item active" data-tab="performance">
+                    <span class="aba-icon">⚡</span>
+                    <span>Performance</span>
+                </div>
+                <div class="aba-item" data-tab="seguranca">   
+                    <span class="aba-icon">🔒</span>
+                    <span>Segurança</span>
+                </div>
+                <div class="aba-item" data-tab="rede">
+                    <span class="aba-icon">🌐</span>
+                    <span>Rede</span>
+                </div>
+                <div class="aba-item" data-tab="analise">
+                    <span class="aba-icon">📊</span>
+                    <span>Análises</span>
+                </div>
+                <div class="aba-item" data-tab="integracao">
+                    <span class="aba-icon">🔧</span>
+                    <span>Integração</span>
+                </div>
+            </div>
+            <div class="caracteristica-conteudo">
+                <div class="conteudo-painel active" id="performance">
+                    <h3>Monitore sua superfície de ataque</h3>
+                    <p>Identifique ativos expostos, visualize riscos em tempo real e solicite testes ofensivos direto da plataforma. Tenha visibilidade contínua da sua superfície externa e reduza pontos de entrada exploráveis</p>
+                    <ul class="caracteristica-lista">
+                        <li>Sub-millisegundos de tempo de resposta</li>
+                        <li>99.99% garantia de tempo de subida</li>
+                        <li>Escalonamento automático sob demanda</li>
+                        <li>Sincronização de dados em tempo real</li>
+                    </ul>
+                </div>
+                <div class="conteudo-painel" id="seguranca">
+                    <h3>Segurança de Grau Militar</h3>
+                    <p>Seus dados estão protegidos pelos protocolos de criptografia mais avançados disponíveis. A segurança em múltiplas camadas garante proteção completa contra ameaças cibernéticas. Você pode contar aos seus amigos sobre o sistema da Elypse Segurança Digital e como ele é fácil de usar.</p>
+                    <ul class="caracteristica-lista">
+                        <li>Encriptação 256-bit AES</li>
+                        <li>Autenticação Biométrica</li>
+                        <li>Arquitetura de conhecimento Zero</li>
+                        <li>Detecção de ameaça em tempo real</li>
+                        <li>Atualização de segurança automatizadas</li>
+                    </ul>
+                </div>
+                <div class="conteudo-painel" id="rede">
+                    <h3>Rede Neural Global</h3>
+                    <p>Conecte-se à nossa infraestrutura global que abrange diversos continentes. Integração perfeita com sistemas existentes e arquitetura preparada para o futuro.</p>
+                    <ul class="caracteristica-lista">
+                        <li>200+ centros de dados globais</li>
+                        <li>Algoritmos de roteamento inteligentes</li>
+                        <li>Compatibilidade entre plataformas</li>
+                        <li>5G e conectividade com satélite</li>
+                        <li>Arquitetura descentralizada</li>
+                    </ul>
+                </div>
+                <div class="conteudo-painel" id="analise">
+                    <h3>Análises avançadas</h3>
+                    <p>Aproveite o poder dos insights baseados em IA para tomar decisões fundamentadas em dados. Análises em tempo real e modelagem preditiva ao seu alcance.</p>
+                    <ul class="caracteristica-lista">
+                        <li>Algoritmos de aprendizado de máquina</li>
+                        <li>Análise preditiva</li>
+                        <li>Criação de painéis personalizados</li>
+                        <li>Visualização de dados em tempo real</li>
+                        <li>Relatórios automatizados</li>
+                    </ul>
+                </div>
+                <div class="conteudo-painel" id="integracao">
+                    <h3>Integração perfeita</h3>
+                    <p>Conecte-se a milhares de aplicativos e serviços por meio de nossa API universal. Desenvolvida para funcionar com suas ferramentas e fluxos de trabalho existentes.</p>
+                    <ul class="caracteristica-lista">
+                        <li>Arquitetura de API RESTful</li>
+                        <li>Suporte a WebSocket</li>
+                        <li>SDK para as principais plataformas</li>
+                        <li>Integrações com um clique</li>
+                        <li>Suporte a webhooks personalizados</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="sobre" id="sobre">
+        <h2 class="secao-titulo">ELYPSE SEGURANÇA DIGITAL</h2>
+        <div class="sobre-conteudo">
+            <div class="sobre-texto">
+                <h2>Pioneira em sistemas digitais de segurança cibernética</h2>
+                <p>Antes de começarmos a falar dos nossos recursos tecnológicos que nos ajudam a desenvolver um trabalho pioneiro em segurança cibernética, gostaríamos de falar um pouco sobre a Elypse Segurança Digital.</p>
+                <p>A Elypse Segurança Digital é uma empresa de segurança cibernética dedicada a oferecer soluções robustas e inovadoras para proteger as organizações contra ameaças digitais. Com uma equipe de especialistas altamente qualificados e com anos de experiência no setor, nosso objetivo é garantir a segurança digital de nossos clientes através de abordagens proativas e tecnológicas avançadas.</p>
+                <p>Adotamos uma abordagem abrangente para a segurança cibernética, combinando tecnologias avançadas com as melhores práticas do setor. Nossa parceria com líderes em tecnologia nos permite oferecer soluções de ponta, que são personalizadas para atender às necessidades específicas de cada cliente.</p>
+            </div>
+            <div class="sobre-visual">
+                <div class="sobre-grafico"></div>
+            </div>
+        </div>
+        
+       <!-- Sobre a empresa -->
+        <div class="sobre-conteudo" style="margin-top: 80px;">
+            <div class="sobre-visual">
+                <div class="sobre-grafico-alt">
+                    <div class="hexagono"></div>
+                    <div class="hexagono"></div>
+                    <div class="hexagono"></div>
+                </div>
+            </div>
+            <div class="sobre-texto">
+                <h2>Inovação Segura em cada Nível Avançado</h2>
+                <p>A Elypse Segurança Digital é especializada em Segurança da Informação. No mundo de hoje, cada organização é digital por padrão. E, como muitas organizações aprenderam, não é mais uma questão de "se" você enfrentará um ciberataque, mas sim, uma questão de "quando".</p>
+                <p>Cada ativo em sua organização está em risco. Os agressores podem atacar indiscriminadamente ou visar ativos específicos, afetando organizações grandes e pequenas nos setores público e privado. Podemos ajudá-lo a proteger seu negócio construindo uma base de cibersegurança, detectando as ameaças cibernéticas que você enfrenta e respondendo a uma violação de cibersegurança.</p>
+                <p>Ajudamos as empresas a alcançar o compliance com as principais leis e regulamentos de proteção de dados, como: LGPD, GDPR, ISO 27001 e ISO 27701. Contamos com um time especializado de profissionais para oferecer o mais alto nível de segurança digital aos nossos clientes. Enquanto você foca no seu negócio, nós protegemos os seus dados!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secão de contato -->
+    <section class="contato" id="contato">
+        <h2 class="secao-titulo">Fale conosco</h2>
+        <div class="contato-conteiner">
+            <div class="contato-formul">
+                <form id="contatoForm">
+                    <div class="form-grupo">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-grupo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar Mensagem</button> 
+                    <div></div>
+                    <div class="video">                         
+                        <iframe id="video" src="https://www.youtube.com/embed/A39Kjj9KkPw?si=l-iPpuRXNQPOCap3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                    
+                    </div>                    
+                </form>
+            </div>
+            <div class="contato-infor">
+                <h3>Conecte-se Agora</h3>
+                <div class="infor-item">
+                    <div class="infor-icon">📧</div>
+                    <div class="infor-detalhes">
+                        <h4>Email</h4>
+                        <p>contato@elypsesegurança.com</p>
+                    </div>
+                </div>
+                <div class="infor-item">
+                    <div class="infor-icon">📱</div>
+                    <div class="infor-detalhes">
+                        <h4>Telefone</h4>
+                        <p>(65) 2345-6789 </p>
+                    </div>
+                </div> 
+                <div class="infor-item"> 
+                    <div class="infor-icon">📍</div>
+                    <div class="infor-detalhes">
+                        <h4>Localização</h4>
+                        <p>Cuiabá - Centro</p>
+                    </div>
+                </div>
+                    <div class="mapa-conteiner">                    
+                       <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3842.9915075181325!2d-56.098062512960674!3d-15.592102599331499!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1764462948410!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                       
+                    </div>                                                       
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="rodape-conteiner">
+            <div class="rodape-links">
+                <a href="./index.html">Política de Privacidade</a>
+                <a href="./index.html">Termos de Serviço</a>
+                <a href="./index.html">Carreiras</a>
+            </div>
+            <p class="copyright">© 2025 ELYPSE SEGURANÇA DIGITAL. Todos direitos reservados. Construindo o amanhã, hoje. | Design: <a href="./index.html" target="_blank" rel="nofollow noopener">Elypse Segurança</a></p>
+        </div>
+    </footer> 
+  <script src="scripts.js"></script>  
+</body>
+</html>
